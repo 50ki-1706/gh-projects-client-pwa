@@ -33,13 +33,13 @@
     "prettier": "3.9.10",
     "tsrs": "0.18.0-ts7.1.0-dev.20260929",
     "typescript": "7.1.0-beta",
-    "vite": "^8.0.10",
+    "vite": "8.3.7",
     "void": "1.2.1"
   },
   "dependencies": {
     "@material-symbols/svg-400": "0.48.1",
     "@valibot/to-json-schema": "1.8.0",
-    "hono": "4.13.13",
+    "hono": "4.13.26",
     "material": "3.2.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
